@@ -1,37 +1,41 @@
 # 🛡️ InfoPol | Consulta Policial Chile
 
-### Tu ayuda de memoria en servicio. Todo a tu alcance.
+### Consulta policial. Todo a tu alcance.
 
 🌐 **Accede al portal:** https://55-49.github.io/InfoPol/
 
-🟢 Acceso gratuito | 📱 Multiplataforma | 🔄 En constante actualización
+🟢 Gratuito · 📱 Multiplataforma · 🔄 En constante actualización
 
 ## 📌 ¿Qué es InfoPol?
 
-InfoPol es una plataforma web independiente, gratuita y de fácil acceso, desarrollada con el propósito de complementar la labor policial diaria, facilitando la consulta de procedimientos, reglamentos, normativa, documentación y modelos de redacción utilizados habitualmente en el servicio.
+InfoPol es una plataforma web independiente y gratuita, creada como herramienta de consulta y ayuda de memoria documental para el servicio policial.
 
-El proyecto nace de la necesidad de reunir información relevante en un solo lugar, permitiendo acceder rápidamente a herramientas de consulta y ayuda de memoria desde computadores, teléfonos y tablets.
+Su finalidad es reunir en un solo lugar procedimientos policiales, tips de partes, modelos de redacción, actas editables, reglamentos, referencias legales y actualizaciones normativas, facilitando el acceso a información relevante durante el servicio y el estudio personal.
 
-Su diseño prioriza la simplicidad, la rapidez y la facilidad de uso, tanto durante el servicio como para el estudio y reforzamiento de conocimientos.
+El proyecto se encuentra en constante desarrollo, incorporando nuevas herramientas, documentación y mejoras conforme a las necesidades de sus usuarios.
 
-## 🚀 ¿Qué puedes hacer en InfoPol?
+## 🚀 Funcionalidades principales
 
-- 🔍 **Buscador inteligente:** encuentra información mediante palabras clave, sinónimos, coincidencias parciales y corrección de errores ortográficos menores.
-- 👮 **Procedimientos policiales:** consulta fichas organizadas por materia, con y sin detenido, antecedentes relevantes y documentos relacionados.
-- 📋 **Tips de partes policiales:** identifica los rubros que habitualmente corresponden a cada procedimiento.
-- 🔤 **Biblioteca de ejemplos A–Z:** consulta modelos generales de redacción como ayuda de memoria.
-- 📑 **Actas editables:** busca y descarga documentos Word directamente desde el portal.
-- 📚 **Reglamentos:** consulta artículos, disposiciones y materias reglamentarias mediante categorías y búsquedas específicas.
-- ⚖️ **Recursos contra sanciones disciplinarias:** referencias reglamentarias, ejemplos orientativos y antecedentes para consultar recursos y apelaciones.
-- 🏛️ **Procesal penal:** información sobre detenciones, derechos, control de identidad, flagrancia, plazos y garantías.
-- ⏱️ **Flagrancia de 24 horas:** apartado destacado sobre la modificación del artículo 130 del Código Procesal Penal y sus hipótesis aplicables.
-- 🚔 **Tránsito:** consulta de infracciones, documentación y procedimientos relacionados con la legislación vial.
-- 🔬 **Ley 20.000:** sección independiente sobre procedimientos relacionados con drogas.
-- 📦 **Cadena de custodia:** modelos y referencias sobre incautación, NUE y remisión de especies.
-- ⭐ **Favoritos:** guarda referencias para futuras consultas.
-- 💬 **Sugerencias y comentarios:** reporta errores, solicita nuevos documentos o propone mejoras.
-- 📲 **Compartir e instalar:** comparte el portal por WhatsApp o agrégalo a la pantalla de inicio de tu dispositivo.
-- 🌙 **Modo nocturno:** adapta la interfaz a distintas condiciones de iluminación.
+| Herramienta | Descripción |
+|---|---|
+| 🔍 Buscador inteligente | Búsqueda por palabras clave, sinónimos y coincidencias aproximadas. |
+| 👮 Procedimientos policiales | Fichas de consulta con y sin detenido, rubros, actas y normativa relacionada. |
+| 📋 Tips de partes | Modelos de redacción organizados por procedimiento. |
+| 🔤 Ejemplos generales A–Z | Biblioteca de rubros y ejemplos como ayuda de memoria. |
+| 📑 Actas Word | Documentos editables, estandarizados y con descarga directa. |
+| 👁️ Vista previa de actas | Visualización de documentos antes de descargarlos. |
+| 📚 Reglamentos | Consulta por materia, reglamento y artículo. |
+| ⚖️ Recursos disciplinarios | Referencias y ejemplos orientativos sobre recursos contra sanciones. |
+| 🏛️ Procesal penal | Detención, derechos, flagrancia, plazos y garantías. |
+| 🚔 Tránsito | Referencias sobre infracciones y procedimientos viales. |
+| 🔬 Ley 20.000 | Consulta documental sobre procedimientos relacionados con drogas. |
+| 📰 Novedades normativas | Actualizaciones legales de interés policial. |
+| 🧮 Herramientas de consulta | Calculadora de edad, intervalos temporales y diccionario policial. |
+| 🕘 Consultas recientes | Acceso a las últimas fichas consultadas. |
+| ⭐ Favoritos | Guarda referencias de interés en tu dispositivo. |
+| 💬 Sugerencias | Canal de participación y reporte de errores. |
+| 📲 Compartir e instalar | Comparte el portal o agrégalo a tu pantalla de inicio. |
+| 🌙 Modo nocturno | Interfaz adaptada a diferentes condiciones de iluminación. |
 
 ## 📊 InfoPol en números
 
@@ -42,113 +46,208 @@ Su diseño prioriza la simplicidad, la rapidez y la facilidad de uso, tanto dura
 | 📄 Modelos de redacción | 88 |
 | 👮 Fichas de procedimientos | 59 |
 | 📑 Actas Word editables | 58 |
+| 👁️ Vistas previas de actas | 58 |
 | 📚 Secciones reglamentarias | 29 |
-| ⚖️ Fichas de procesal penal | 14 |
 | 📖 Fragmentos normativos | 2.848 |
 
-La biblioteca continuará ampliándose conforme avance el desarrollo del proyecto.
+Estas cantidades continuarán aumentando conforme avance el desarrollo de la plataforma.
+
+## 🆕 Última actualización — Versión 34.0
+
+📅 **2 de diciembre de 2026**
+
+### 📑 Estandarización de actas policiales
+
+Se realizó una renovación general de la biblioteca documental, con el objetivo de proporcionar formularios uniformes, profesionales y fáciles de rellenar, utilizables por funcionarios de distintas unidades policiales del país.
+
+Características del nuevo formato:
+
+| Característica | Formato |
+|---|---|
+| Tipo de archivo | Word DOCX |
+| Tamaño de hoja | Oficio |
+| Dimensiones | 216 × 330 mm |
+| Tipografía | Century Gothic |
+| Tamaño de letra base | 11 puntos |
+| Encabezados | Estandarizados |
+| Logo | Escudo institucional |
+| Títulos | Centrados y destacados |
+| Campos de llenado | Espacios disponibles para completar |
+| Identificación territorial | Generalizada |
+
+Principales mejoras:
+
+- Eliminación de referencias fijas a comisarías, prefecturas y destacamentos específicos.
+- Generalización de ciudades, comunas, fiscalías, tribunales y centros asistenciales.
+- Eliminación de fechas y horarios preestablecidos que no correspondan.
+- Modernización de documentos antiguos al formato DOCX.
+- Mejor distribución de espacios y campos de identificación.
+- Estandarización de encabezados, títulos y secciones.
+- Conservación de la extensión de los formularios de una página durante las pruebas.
+- Corrección de superposiciones y problemas de presentación.
+
+### 👁️ Nuevo sistema de vista previa
+
+Ahora es posible visualizar las actas antes de descargarlas.
+
+**Desde computadores:**
+
+- Mantén el cursor sobre el acta para visualizar una imagen flotante de su primera página.
+- Utiliza el botón de vista previa para ampliar el documento.
+- Descarga directamente el archivo Word seleccionado.
+
+**Desde teléfonos y tablets:**
+
+- Presiona el icono del ojo para abrir la vista previa.
+- Consulta el formato y la cantidad de páginas.
+- Descarga el documento editable.
+
+Las vistas previas también están disponibles en las actas relacionadas con las fichas de procedimientos policiales.
+
+La representación visual y la paginación pueden variar ligeramente según la aplicación utilizada y las fuentes instaladas en el dispositivo.
+
+## ⚖️ Actualizaciones normativas
+
+InfoPol dispone de un apartado especializado en novedades legislativas, con fichas documentales y referencias a fuentes oficiales.
+
+### ⏱️ Ley N.º 21.845 — Flagrancia
+
+- Actualización del artículo 130 del Código Procesal Penal.
+- Consulta del alcance temporal de la flagrancia policial de 24 horas y sus hipótesis legales.
+- Diferenciación entre flagrancia y plazos posteriores a la detención.
+- Referencias sobre entrega voluntaria de registros audiovisuales.
+- Actualizaciones relacionadas con actuaciones policiales e instrucciones generales.
+
+### 🛡️ Ley N.º 21.849 — Uso de la fuerza
+
+- Principios aplicables al uso de la fuerza.
+- Deberes y responsabilidades del personal policial.
+- Obligaciones de registro y reporte.
+- Garantías durante investigaciones y procedimientos administrativos.
+- Referencias al Código Procesal Penal.
+- Acceso a la fuente legal oficial.
+
+### 🚔 Ley N.º 21.844 — Reserva registral
+
+- Referencias sobre la reserva de información registral de determinados vehículos policiales.
+- Modificaciones relacionadas con la Ley de Tránsito.
+- Consulta de su alcance y fuente normativa.
+
+Las novedades se presentan mediante tarjetas destacadas en la página principal, facilitando el acceso a las actualizaciones de interés policial.
+
+Estas fichas constituyen una selección documental y no una revisión exhaustiva de todas las modificaciones legales.
+
+## 👮 Procedimientos policiales integrados
+
+Las fichas de procedimientos permiten consultar diferentes contenidos desde una misma ventana:
+
+- **Resumen:** antecedentes y referencias documentales.
+- **Rubros:** modelos de redacción relacionados.
+- **Actas:** formularios editables con vista previa y descarga.
+- **Normativa:** referencias legales y fuentes de consulta.
+
+Esta organización busca reducir el tiempo de búsqueda y evitar desplazamientos innecesarios entre las diferentes secciones del portal.
+
+## 📋 Tips de partes policiales
+
+La sección de tips dispone de dos modalidades de consulta:
+
+### Por procedimiento
+
+Permite identificar los rubros relacionados con un procedimiento específico, diferenciando los antecedentes principales, condicionales y complementarios.
+
+### Biblioteca general de ejemplos A–Z
+
+Permite consultar directamente los modelos de redacción, independientemente del procedimiento policial.
+
+Incluye:
+
+- Búsqueda inteligente de rubros.
+- Modelos de redacción individuales.
+- Variantes de textos.
+- Copiado rápido al portapapeles.
+- Selección múltiple opcional.
+- Antecedentes básicos agrupados en apartados secundarios.
+- Organización minimalista y de fácil lectura.
+
+## 🧰 Herramientas complementarias
+
+### 🎂 Calculadora de edad
+
+Permite calcular la edad cumplida a partir de una fecha de nacimiento y una fecha de referencia.
+
+### ⏳ Calculadora de tiempo
+
+Permite calcular el intervalo transcurrido entre dos fechas y horas, como apoyo para consultar los límites temporales asociados a las hipótesis de flagrancia señaladas en el portal.
+
+Esta herramienta no determina por sí sola la legalidad de una detención.
+
+### 📖 Diccionario policial
+
+Biblioteca de conceptos y abreviaturas utilizadas frecuentemente en la documentación policial, tales como NUE, VIF, DAU, RUC, RIT y CPP.
+
+### 📋 Lista documental
+
+Facilita la consulta de antecedentes, actas y respaldos relacionados con los procedimientos policiales.
+
+### 🕘 Consultas recientes y favoritos
+
+Permite recuperar referencias documentales consultadas anteriormente, utilizando el almacenamiento local del navegador.
 
 ## 🎨 Diseño y experiencia de usuario
 
-InfoPol incorpora una identidad visual minimalista inspirada en la filosofía de diseño de Apple, combinando una estética moderna con tonalidades verdes, iconografía uniforme y una navegación intuitiva.
+InfoPol cuenta con una identidad visual propia, inspirada en el diseño minimalista y en los paisajes naturales del sur de Chile.
 
-### Características visuales
+- 🟢 Tonalidades verdes y fondos claros.
+- 🏔️ Montañas y paisajes vectoriales.
+- 🛡️ Logo e identidad visual propios.
+- ✨ Animaciones suaves y progresivas.
+- 🔄 Transiciones entre páginas.
+- 📲 Botón flotante de compartir animado.
+- 🌙 Modo claro y oscuro.
+- 📱 Navegación adaptada a teléfonos.
+- 🧭 Barra inferior de navegación móvil.
+- 🖥️ Compatibilidad con computadores y tablets.
+- ♿ Compatibilidad con preferencias de movimiento reducido.
+- 📚 Interfaces de consulta simplificadas.
 
-- Diseño moderno, limpio y profesional.
-- Logo e identidad visual propios.
-- Paisajes vectoriales inspirados en la naturaleza del sur de Chile.
-- Colores verdes suaves y fondos claros.
-- Animaciones progresivas.
-- Transiciones suaves entre secciones.
-- Iconos interactivos.
-- Ventanas emergentes compactas.
-- Accesos rápidos a las herramientas principales.
-- Compatibilidad con dispositivos móviles.
-- Modo claro y oscuro.
-- Adaptación a las preferencias de movimiento reducido del dispositivo.
+El diseño busca facilitar la navegación sin sobrecargar al usuario con elementos innecesarios.
 
-## 🆕 Última actualización — Versión 30.0
+## 📅 Historial de actualizaciones recientes
 
-📅 **Fecha: 28 de noviembre de 2026**
-
-### Principales mejoras acumuladas
-
-**🎨 Diseño y animaciones**
-
-- Renovación de la identidad visual del portal.
-- Incorporación de un nuevo logo profesional.
-- Rediseño de los paisajes y montañas vectoriales.
-- Corrección de cortes visuales en las ilustraciones.
-- Animaciones más pausadas y fluidas.
-- Transiciones en tarjetas, iconos y botones.
-- Animaciones en el botón flotante de compartir.
-- Mejora de las ventanas emergentes.
-- Optimización del pie de página.
-
-**📋 Tips y rubros policiales**
-
-- Simplificación de la interfaz.
-- Eliminación de controles y desplegables innecesarios.
-- Incorporación de una biblioteca general de ejemplos.
-- Organización de rubros según el procedimiento.
-- Separación visual de los antecedentes básicos.
-- Copiado rápido de modelos de redacción.
-- Selección múltiple opcional.
-- Buscador inteligente de procedimientos y rubros.
-
-**🔍 Búsqueda y navegación**
-
-- Mejor reconocimiento de palabras clave.
-- Tolerancia a errores ortográficos menores.
-- Reconocimiento de términos equivalentes.
-- Resultados ordenados por relevancia.
-- Integración de situaciones frecuentes en el buscador general.
-- Simplificación del menú principal.
-- Mejor organización de las categorías.
-
-**📚 Reglamentos y normativa**
-
-- Nuevo índice de reglamentos.
-- Consultas organizadas por materia.
-- Incorporación de recursos contra sanciones disciplinarias.
-- Mejoras en la sección de procesal penal.
-- Apartado destacado sobre flagrancia de 24 horas.
-- Separación de Tránsito y Ley 20.000.
-
-**📑 Actas y documentación**
-
-- Catálogo compacto de documentos editables.
-- Búsqueda por nombre y categoría.
-- Descarga directa de archivos Word.
-- Visualización de 30 actas por página.
-- Documentos relacionados dentro de las fichas de procedimientos.
-
-**⚙️ Mejoras generales**
-
-- Corrección de errores de programación.
-- Optimización de los listados documentales.
-- Mejor compatibilidad con teléfonos y computadores.
-- Integración del contador de visitas Stats4U.
-- Incorporación de un sistema de sugerencias mediante GitHub Issues.
-- Conservación de la estructura HTML autónoma.
+| Versión | Principales mejoras |
+|---|---|
+| V34 | Estandarización de las 58 actas, formato oficio, Century Gothic y vistas previas. |
+| V33 | Rediseño de novedades normativas, tarjetas destacadas e iconografía. |
+| V32 | Generalización territorial de las actas y modernización de documentos Word. |
+| V31 | Fichas integradas, novedades legales, herramientas y navegación móvil. |
+| V30 | Animaciones, transiciones y renovación de paisajes vectoriales. |
+| V29 | Simplificación de tips y biblioteca general de ejemplos. |
+| V28 | Simplificación de reglamentos y rubros policiales. |
+| V27 | Mejoras en actas, tips y procesal penal. |
+| V26 | Sistema de sugerencias, categorías y optimización de buscadores. |
+| V25 | Renovación del logo, identidad visual y pie de página. |
 
 ## 💬 Ayúdanos a mejorar InfoPol
 
-La participación de los usuarios es fundamental para continuar ampliando y perfeccionando esta herramienta.
+Este proyecto continuará creciendo gracias a las necesidades detectadas y a los aportes de sus usuarios.
 
 Puedes colaborar mediante:
 
-- 💡 Sugerencias de nuevas funcionalidades.
+- 💡 Sugerencias de nuevas herramientas.
 - 🐞 Reportes de errores.
-- 📚 Solicitudes de nuevos procedimientos.
-- 📑 Solicitudes de actas y formularios.
-- 📝 Aportes sobre tips y rubros policiales.
-- ⚖️ Observaciones sobre actualizaciones normativas.
+- 👮 Solicitudes de nuevos procedimientos.
+- 📑 Aportes de actas y formularios.
+- 📝 Correcciones de tips y modelos de redacción.
+- ⚖️ Observaciones sobre modificaciones legales.
+- 📚 Actualizaciones reglamentarias.
 - 🎨 Propuestas de mejoras visuales.
 
-👉 **[Enviar una sugerencia o reportar un error](https://github.com/55-49/InfoPol/issues)**
+### 👉 [Enviar una sugerencia o reportar un error](https://github.com/55-49/InfoPol/issues)
 
-Los comentarios enviados mediante GitHub son públicos y requieren una cuenta. No deben incluir antecedentes personales, información reservada ni documentación confidencial.
+Los comentarios enviados mediante GitHub son públicos y requieren una cuenta.
+
+No se deben compartir antecedentes personales, información policial reservada ni documentación confidencial.
 
 ## 🛠️ Tecnologías utilizadas
 
@@ -156,73 +255,87 @@ Los comentarios enviados mediante GitHub son públicos y requieren una cuenta. N
 |---|---|
 | HTML5 | Estructura del portal |
 | CSS3 | Diseño, estilos y animaciones |
-| JavaScript | Buscadores, filtros y funcionalidades |
-| SVG | Iconos, logo y paisajes vectoriales |
+| JavaScript | Buscadores y funcionalidades |
+| SVG | Iconos y paisajes vectoriales |
+| DOCX | Formularios editables |
+| LocalStorage | Preferencias, favoritos y consultas recientes |
 | GitHub Pages | Alojamiento web |
-| GitHub Issues | Sugerencias y reportes |
+| GitHub Issues | Sugerencias y reportes de errores |
 | Stats4U | Estadísticas de visitas |
-| LocalStorage | Preferencias y favoritos |
 
-El proyecto se encuentra desarrollado principalmente en un único archivo HTML, facilitando su mantenimiento, actualización y publicación sin necesidad de contratar servidores adicionales.
+InfoPol está desarrollado principalmente en un único archivo HTML autocontenido, que incorpora su interfaz, funcionalidades, biblioteca documental, formularios y vistas previas.
+
+Esta arquitectura facilita su actualización y publicación sin necesidad de administrar servidores adicionales.
 
 ## 🔮 Próximas mejoras
 
-InfoPol continuará evolucionando conforme a las necesidades detectadas y los aportes recibidos.
+El proyecto se encuentra en desarrollo permanente.
 
-- [ ] Incorporar nuevos procedimientos policiales.
-- [ ] Ampliar la biblioteca de tips y rubros.
-- [ ] Incorporar nuevos modelos de redacción.
-- [ ] Actualizar reglamentos y referencias legales.
-- [ ] Agregar nuevas actas y formularios editables.
-- [ ] Mejorar continuamente los buscadores.
-- [ ] Incorporar herramientas complementarias para el servicio.
-- [ ] Perfeccionar la navegación y las animaciones.
-- [ ] Optimizar el rendimiento en dispositivos móviles.
-- [ ] Revisar y corregir permanentemente los contenidos.
+- [ ] Ampliar la biblioteca de procedimientos policiales.
+- [ ] Incorporar nuevos tips y rubros.
+- [ ] Agregar nuevos modelos de redacción.
+- [ ] Incorporar nuevas actas y formularios.
+- [ ] Revisar y actualizar la documentación jurídica.
+- [ ] Mantener actualizadas las novedades normativas.
+- [ ] Mejorar la precisión de los buscadores.
+- [ ] Ampliar el diccionario policial.
+- [ ] Optimizar el rendimiento y la velocidad de carga.
+- [ ] Perfeccionar la visualización de documentos.
+- [ ] Incorporar mejoras sugeridas por los usuarios.
+- [ ] Continuar revisando la accesibilidad y experiencia móvil.
 
 ## 📖 Fuentes y referencias
 
-La plataforma reúne material documental de consulta y referencias relacionadas con:
+La plataforma reúne material documental y referencias relacionadas con:
 
-- Biblioteca del Congreso Nacional de Chile — LeyChile.
+- Biblioteca del Congreso Nacional de Chile.
 - Código Procesal Penal.
 - Código Penal.
 - Ley de Tránsito.
 - Ley 20.000.
 - Reglamentos institucionales.
 - Legislación especial.
-- Modelos documentales y formularios de referencia.
+- Diario Oficial.
+- Formularios y modelos documentales de referencia.
 
-🔗 [Consultar legislación vigente en LeyChile](https://www.bcn.cl/leychile/)
+🔗 [Biblioteca del Congreso Nacional — LeyChile](https://www.bcn.cl/leychile/)
+
+🔗 [Diario Oficial de la República de Chile](https://www.diariooficial.interior.gob.cl/)
 
 ## ⚠️ Aviso importante
 
 InfoPol es una iniciativa independiente de apoyo documental y ayuda de memoria. No corresponde a una plataforma oficial de Carabineros de Chile, del Ministerio Público ni de otra institución del Estado.
 
-La información disponible tiene carácter orientativo y no reemplaza la legislación vigente, los reglamentos institucionales, las instrucciones de la superioridad ni las disposiciones impartidas por el fiscal de turno.
+Los modelos de redacción, actas y fichas disponibles tienen carácter orientativo. Su utilización debe ajustarse a la legislación vigente, los formatos institucionales autorizados, las instrucciones de la superioridad y las disposiciones impartidas por el fiscal de turno.
 
-Cada procedimiento debe evaluarse conforme a sus circunstancias particulares y a la normativa aplicable.
+Las modificaciones de presentación de los formularios no constituyen una certificación de su vigencia jurídica ni una aprobación institucional.
 
----
+Cada procedimiento debe evaluarse conforme a sus circunstancias particulares.
 
-## 🇨🇱 InfoPol — Conocimiento al servicio de quienes sirven.
-
-**Una herramienta creada para facilitar la consulta, compartir conocimientos y complementar la labor policial diaria.**
-
-📚 Conocimiento · Procedimientos · Aprendizaje · Servicio
-
-### 📍 Estado del proyecto
+## 📍 Estado del proyecto
 
 | Información | Estado |
 |---|---|
-| 🚀 Versión actual | 30.0 |
-| 📅 Última actualización | 28/11/2026 |
+| 🚀 Versión actual | 34.0 |
+| 📅 Última actualización | 02/12/2026 |
 | 🟢 Estado | En desarrollo continuo |
 | 🌐 Alojamiento | GitHub Pages |
 | 💚 Acceso | Gratuito |
+| 📑 Actas disponibles | 58 |
+| 👁️ Vistas previas | 58 |
 | 📱 Compatibilidad | PC, Android, iPhone y tablets |
 | 💬 Participación | Abierta a sugerencias |
 
-**INFOPOL — Tu ayuda de memoria en servicio.**
+---
+
+# 🇨🇱 InfoPol
+
+### Conocimiento al servicio de quienes sirven.
+
+Una iniciativa orientada a facilitar la consulta, compartir conocimientos y complementar la labor policial diaria.
+
+**Conocimiento · Procedimientos · Aprendizaje · Servicio**
 
 🌐 https://55-49.github.io/InfoPol/
+
+💚 Proyecto en constante crecimiento.
