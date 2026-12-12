@@ -52,8 +52,10 @@ El proyecto se encuentra en constante desarrollo, incorporando nuevas herramient
 
 Estas cantidades continuarán aumentando conforme avance el desarrollo de la plataforma.
 
-## Revisión del 11 de diciembre de 2026
+## Última actualización · Versión 35.0 · 11 de diciembre de 2026
 
+- Añadido un cuadro al pie con el resumen de la versión y un acceso a Novedades normativas.
+- Incorporadas fichas de monitoreo sobre la consulta del Reglamento de Seguridad Privada, el seguimiento de la Ley N.º 21.553 y el artículo 4 de la Ley N.º 20.000.
 - Corregida la carga del índice de reglamentos y de los listados iniciales de Procesal penal y Tránsito.
 - Mejorada la búsqueda por número de reglamento y artículo, incluidos los sufijos como bis y ter.
 - El texto indexado de los reglamentos sigue disponible en el HTML. El PDF original requiere una copia adicional y no se encuentra publicado.
@@ -323,8 +325,8 @@ Cada procedimiento debe evaluarse conforme a sus circunstancias particulares.
 
 | Información | Estado |
 |---|---|
-| 🚀 Versión actual | 34.0 |
-| 📅 Última actualización | 02/12/2026 |
+| 🚀 Versión actual | 35.0 |
+| 📅 Última actualización | 11/12/2026 |
 | 🟢 Estado | En desarrollo continuo |
 | 🌐 Alojamiento | GitHub Pages |
 | 💚 Acceso | Gratuito |
