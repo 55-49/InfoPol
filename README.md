@@ -52,7 +52,14 @@ El proyecto se encuentra en constante desarrollo, incorporando nuevas herramient
 
 Estas cantidades continuarán aumentando conforme avance el desarrollo de la plataforma.
 
-## 🆕 Última actualización — Versión 34.0
+## Revisión del 11 de diciembre de 2026
+
+- Corregida la carga del índice de reglamentos y de los listados iniciales de Procesal penal y Tránsito.
+- Mejorada la búsqueda por número de reglamento y artículo, incluidos los sufijos como bis y ter.
+- El texto indexado de los reglamentos sigue disponible en el HTML. El PDF original requiere una copia adicional y no se encuentra publicado.
+- Añadidas referencias oficiales a la Ley de Tránsito, la Ley N.º 21.817 y la regla de entrada en vigor de la Ley N.º 21.553. La última queda en seguimiento documental.
+
+## Versión 34.0
 
 📅 **2 de diciembre de 2026**
 
