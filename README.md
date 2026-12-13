@@ -4,7 +4,7 @@
 
 🌐 **Accede al portal:** https://55-49.github.io/InfoPol/
 
-🟢 Gratuito · 📱 Multiplataforma · 🔄 En constante actualización
+🔵 Gratuito · 📱 Multiplataforma · 🔄 En constante actualización
 
 ## 📌 ¿Qué es InfoPol?
 
@@ -18,7 +18,7 @@ El proyecto se encuentra en constante desarrollo, incorporando nuevas herramient
 
 | Herramienta | Descripción |
 |---|---|
-| 🔍 Buscador inteligente | Búsqueda por palabras clave, sinónimos y coincidencias aproximadas. |
+| 🔍 Búsqueda en vivo | Sugerencias de actas, procedimientos, reglamentos y secciones mientras escribes. |
 | 👮 Procedimientos policiales | Fichas de consulta con y sin detenido, rubros, actas y normativa relacionada. |
 | 📋 Tips de partes | Modelos de redacción organizados por procedimiento. |
 | 🔤 Ejemplos generales A–Z | Biblioteca de rubros y ejemplos como ayuda de memoria. |
@@ -34,8 +34,8 @@ El proyecto se encuentra en constante desarrollo, incorporando nuevas herramient
 | 🕘 Consultas recientes | Acceso a las últimas fichas consultadas. |
 | ⭐ Favoritos | Guarda referencias de interés en tu dispositivo. |
 | 💬 Sugerencias | Canal de participación y reporte de errores. |
-| 📲 Compartir e instalar | Comparte el portal o agrégalo a tu pantalla de inicio. |
-| 🌙 Modo nocturno | Interfaz adaptada a diferentes condiciones de iluminación. |
+| 🎟️ Beneficios y convenios | Catálogo separado con filtros por rubro, comuna e institución. |
+| 📲 Compartir e instalar | Disponible en «Más», al pie de la página. |
 
 ## 📊 InfoPol en números
 
@@ -52,7 +52,15 @@ El proyecto se encuentra en constante desarrollo, incorporando nuevas herramient
 
 Estas cantidades continuarán aumentando conforme avance el desarrollo de la plataforma.
 
-## Última actualización · Versión 35.0 · 11 de diciembre de 2026
+## Última actualización · 13 de diciembre de 2026
+
+- Nuevo diseño azul con colores por sección, ilustraciones propias, iconos renovados y tarjetas redondeadas.
+- Navegación de escritorio y barra móvil flotante. «Compartir e instalar» quedó en «Más», al pie de página.
+- Búsqueda global con sugerencias instantáneas y controles de teclado. Procedimientos y reglamentos se agrupan por tipo.
+- Se mantienen las 58 actas Word editables con vista previa y descarga.
+- Nueva sección [Beneficios y convenios](https://55-49.github.io/InfoPol/#beneficios), con 317 registros de CAEP, Bienestar de Carabineros y otras fuentes; 252 son referencias del directorio pendientes de confirmación. Consulta vigencia, sucursales y requisitos con el proveedor antes de usar un descuento.
+
+## Versión 35.0 · 11 de diciembre de 2026
 
 - Añadido un cuadro al pie con el resumen de la versión y un acceso a Novedades normativas.
 - Incorporadas fichas de monitoreo sobre la consulta del Reglamento de Seguridad Privada, el seguimiento de la Ley N.º 21.553 y el artículo 4 de la Ley N.º 20.000.
@@ -142,7 +150,7 @@ InfoPol dispone de un apartado especializado en novedades legislativas, con fich
 - Modificaciones relacionadas con la Ley de Tránsito.
 - Consulta de su alcance y fuente normativa.
 
-Las novedades se presentan mediante tarjetas destacadas en la página principal, facilitando el acceso a las actualizaciones de interés policial.
+Las fichas se pueden consultar en Novedades y mediante accesos en la columna lateral de escritorio.
 
 Estas fichas constituyen una selección documental y no una revisión exhaustiva de todas las modificaciones legales.
 
@@ -205,27 +213,18 @@ Permite recuperar referencias documentales consultadas anteriormente, utilizando
 
 ## 🎨 Diseño y experiencia de usuario
 
-InfoPol cuenta con una identidad visual propia, inspirada en el diseño minimalista y en los paisajes naturales del sur de Chile.
+InfoPol combina una base azul fija con colores de acento por sección. El símbolo Rumbo, las ilustraciones y los iconos forman una identidad sin marcas institucionales en la interfaz.
 
-- 🟢 Tonalidades verdes y fondos claros.
-- 🏔️ Montañas y paisajes vectoriales.
-- 🛡️ Logo e identidad visual propios.
-- ✨ Animaciones suaves y progresivas.
-- 🔄 Transiciones entre páginas.
-- 📲 Botón flotante de compartir animado.
-- 🌙 Modo claro y oscuro.
-- 📱 Navegación adaptada a teléfonos.
-- 🧭 Barra inferior de navegación móvil.
-- 🖥️ Compatibilidad con computadores y tablets.
-- ♿ Compatibilidad con preferencias de movimiento reducido.
-- 📚 Interfaces de consulta simplificadas.
-
-El diseño busca facilitar la navegación sin sobrecargar al usuario con elementos innecesarios.
+- En escritorio, el menú lateral y la columna de accesos complementarios acompañan al contenido principal.
+- En móvil, una barra flotante da acceso a Inicio, Buscar, Actas, Beneficios y Más.
+- El pie incluye «Vista móvil» para revisar el diseño desde escritorio. Las transiciones respetan la preferencia de movimiento reducido del dispositivo.
 
 ## 📅 Historial de actualizaciones recientes
 
 | Versión | Principales mejoras |
 |---|---|
+| 13/12/2026 | Rediseño azul, navegación móvil, búsqueda instantánea y catálogo de convenios. |
+| V35 | Mejoras en reglamentos, Tránsito, Procesal penal y referencias normativas. |
 | V34 | Estandarización de las 58 actas, formato oficio, Century Gothic y vistas previas. |
 | V33 | Rediseño de novedades normativas, tarjetas destacadas e iconografía. |
 | V32 | Generalización territorial de las actas y modernización de documentos Word. |
@@ -309,7 +308,7 @@ La plataforma reúne material documental y referencias relacionadas con:
 
 🔗 [Biblioteca del Congreso Nacional — LeyChile](https://www.bcn.cl/leychile/)
 
-🔗 [Diario Oficial de la República de Chile](https://www.diariooficial.interior.gob.cl/)
+🔗 [Diario Oficial de la República de Chile](https://diariooficial2.interior.gob.cl/)
 
 ## ⚠️ Aviso importante
 
@@ -325,11 +324,11 @@ Cada procedimiento debe evaluarse conforme a sus circunstancias particulares.
 
 | Información | Estado |
 |---|---|
-| 🚀 Versión actual | 35.0 |
-| 📅 Última actualización | 11/12/2026 |
-| 🟢 Estado | En desarrollo continuo |
+| 🚀 Edición actual | Rediseño del 13/12/2026 |
+| 📅 Última actualización | 13/12/2026 |
+| 🔵 Estado | En desarrollo continuo |
 | 🌐 Alojamiento | GitHub Pages |
-| 💚 Acceso | Gratuito |
+| 🔵 Acceso | Gratuito |
 | 📑 Actas disponibles | 58 |
 | 👁️ Vistas previas | 58 |
 | 📱 Compatibilidad | PC, Android, iPhone y tablets |
@@ -347,4 +346,4 @@ Una iniciativa orientada a facilitar la consulta, compartir conocimientos y comp
 
 🌐 https://55-49.github.io/InfoPol/
 
-💚 Proyecto en constante crecimiento.
+🔵 Proyecto en constante crecimiento.
