@@ -1556,6 +1556,8 @@ body .topbar{background:#fff}
 .ip-right .ip-latest-list .secondary{display:block;width:100%;background:transparent;border:0;color:var(--ink);min-height:36px;padding:7px 9px;text-align:left;border-radius:9px;font:inherit;font-size:.85rem;line-height:1.29;overflow-wrap:anywhere}
 .ip-right .ip-latest-list .secondary:is(:hover,:focus-visible){background:var(--pale);color:var(--green)}
 .ip-right .ip-latest-list li+li{border-top:1px solid var(--line)}
+</style><style id="ip-footer-popover-style">
+#ip-footer-panel[popover]{position:fixed;inset:var(--footer-pop-top,auto) var(--footer-pop-right,10px) var(--footer-pop-bottom,10px) auto;margin:0;box-sizing:border-box;width:var(--footer-pop-width,min(370px,calc(100% - 20px)));height:auto;max-height:var(--footer-pop-max,60dvh);overflow:auto;overscroll-behavior:contain;box-shadow:0 10px 28px #15233431;color:var(--ink)}
 </style></head><body><div id="ip-boot-indicator" aria-hidden="true"><span class="ip-boot-track"></span><span>Cargando InfoPol…</span></div><noscript><p style="padding:1rem;background:#fff4d5;color:#222">Activa JavaScript en Chrome, Edge o Firefox para utilizar el buscador y descargar las actas.</p></noscript>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header class="topbar"><div class="topinner"><div class="ip-top-start"><button class="brand" data-page="inicio" aria-label="Inicio de InfoPol"><svg class="ip-initial-mark" width="38" height="38" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
@@ -1749,6 +1751,51 @@ body .topbar{background:#fff}
 </details><div class="footerlinks"><a href="https://www.bcn.cl/leychile/" rel="noopener noreferrer" target="_blank">LeyChile</a><button data-page="sugerencias" type="button">Enviar sugerencias</button></div><div class="portal-meta"><div class="visit-counter footer-meta-card" id="stats4u-counter"><div class="meta-label"><svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"></path><circle cx="12" cy="12" r="3"></circle></svg><span>Visitas del portal</span></div><div class="stats4u-slot"><script async="" data-id="6190817357" data-style="904" src="https://www.stats4u.net/s4u.js"></script><!-- Stats4U #6190817357 · Estadísticas y ajustes de este contador: https://www.stats4u.net/live/6190817357 --><noscript>Activa JavaScript para consultar el contador.</noscript></div></div></div><p class="visit-privacy">Contador de visitas: Stats4U.</p></div><p class="small footer-status" id="pwa-status" role="status"><span class="ip-phone-desktop-hint">Instalación disponible en «Más» del pie, en navegadores compatibles.</span><span class="ip-phone-footer-hint">Comparte la tarjeta o instala InfoPol desde «Más → Mi espacio».</span></p></footer>
 <script id="ip-footer-disclosure">(()=>{
   const toggle=document.getElementById('ip-footer-toggle'), panel=document.getElementById('ip-footer-panel');
+  if(typeof panel.showPopover==='function'){
+    panel.setAttribute('popover','auto');
+    toggle.setAttribute('popovertarget',panel.id);
+    panel.hidden=false;
+    const gap=8, edge=10;
+    function place(){
+      const r=toggle.getBoundingClientRect(), w=document.documentElement.clientWidth;
+      const h=document.documentElement.clientHeight;
+      const topBar=document.querySelector('.topbar')?.getBoundingClientRect().bottom||0;
+      const top=Math.max(edge,Math.min(topBar+gap,h/3));
+      const width=Math.min(370,Math.max(0,w-edge*2));
+      const right=Math.max(edge,Math.min(w-r.right,w-width-edge));
+      panel.style.setProperty('--footer-pop-width',width+'px');
+      panel.style.setProperty('--footer-pop-right',right+'px');
+      const above=r.top-gap-top;
+      const below=h-edge-r.bottom-gap;
+      if(above<138 && below>above){
+        panel.style.setProperty('--footer-pop-top',Math.round(r.bottom+gap)+'px');
+        panel.style.setProperty('--footer-pop-bottom','auto');
+        panel.style.setProperty('--footer-pop-max',Math.max(0,below)+'px');
+      }else{
+        panel.style.setProperty('--footer-pop-top','auto');
+        panel.style.setProperty('--footer-pop-bottom',Math.round(h-r.top+gap)+'px');
+        panel.style.setProperty('--footer-pop-max',Math.max(0,above)+'px');
+      }
+    }
+    let frame=0;
+    function update(){
+      if(frame||!panel.matches(':popover-open'))return;
+      frame=requestAnimationFrame(()=>{
+        frame=0;
+        if(!panel.matches(':popover-open'))return;
+        const r=toggle.getBoundingClientRect();
+        if(r.bottom<=0||r.top>=document.documentElement.clientHeight){panel.hidePopover();return;}
+        place();
+      });
+    }
+    panel.addEventListener('beforetoggle',event=>{if(event.newState==='open')place();});
+    panel.addEventListener('toggle',()=>toggle.setAttribute('aria-expanded',String(panel.matches(':popover-open'))));
+    window.addEventListener('resize',update,{passive:true});
+    window.addEventListener('scroll',update,{passive:true,capture:true});
+    document.addEventListener('page-change',()=>{if(panel.matches(':popover-open'))panel.hidePopover();});
+    return;
+  }
+  // A non-overlapping disclosure for browsers without native popovers.
   function setOpen(open){
     panel.hidden=!open;
     toggle.setAttribute('aria-expanded',String(open));
