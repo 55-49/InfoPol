@@ -1558,7 +1558,105 @@ body .topbar{background:#fff}
 .ip-right .ip-latest-list li+li{border-top:1px solid var(--line)}
 </style><style id="ip-footer-popover-style">
 #ip-footer-panel[popover]{position:fixed;inset:var(--footer-pop-top,auto) var(--footer-pop-right,10px) var(--footer-pop-bottom,10px) auto;margin:0;box-sizing:border-box;width:var(--footer-pop-width,min(370px,calc(100% - 20px)));height:auto;max-height:var(--footer-pop-max,60dvh);overflow:auto;overscroll-behavior:contain;box-shadow:0 10px 28px #15233431;color:var(--ink)}
-</style></head><body><div id="ip-boot-indicator" aria-hidden="true"><span class="ip-boot-track"></span><span>Cargando InfoPol…</span></div><noscript><p style="padding:1rem;background:#fff4d5;color:#222">Activa JavaScript en Chrome, Edge o Firefox para utilizar el buscador y descargar las actas.</p></noscript>
+</style><style id="ip-misaldo-design">
+/* InfoPol: visual language from MiSaldo; navigation and data stay independent. */
+:root{--ip-ease:cubic-bezier(.22,.75,.25,1);--ip-surface-shadow:0 4px 18px #2349790e;--ip-dock-shadow:0 10px 36px #152b5430}
+:root[data-ip-theme=blue]{--bg:#edf2fa;--green:#174fab;--accent:#155eef;--pale:#e5eeff;--line:#dce5f2;--field:#f4f7fc}
+:root[data-theme=dark]{--ip-surface-shadow:0 3px 14px #0003;--ip-dock-shadow:0 10px 36px #0006}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.topbar .ip-head-search .ip-global-field,.topbar .brand-wordmark{border-radius:13px}
+.ip-social-shell .ip-rail :is(nav,.ip-rail-box),.ip-social-shell .ip-compact-footer .ip-footer-line{border-radius:19px;box-shadow:var(--ip-surface-shadow)}
+.ip-social-shell .ip-left nav button,.ip-social-shell .ip-left nav button.active{font-weight:500}
+#contenido>.page>.module-head,#contenido>#inicio>.rumbo-hero{border-radius:22px;box-shadow:var(--ip-surface-shadow)}
+#contenido .module-head .pagetitle,#inicio .rumbo-hero h1{letter-spacing:-.045em}
+#contenido :is(.panel.ip-topic-body,.ip-unified-search,.rumbo-access,.home-v20-panel,.ip-public-feed,.ip-fav-panel){border-radius:19px}
+#contenido :is(.rumbo-access,.home-v20-panel,.ip-public-feed,.ip-fav-panel){background-color:var(--white);box-shadow:var(--ip-surface-shadow)}
+#inicio .rumbo-access-grid>button{padding:6px 6px 8px;border-radius:16px;gap:4px;background:color-mix(in srgb,var(--tile) 5%,var(--white))}
+#inicio .rumbo-access-grid>button>.rumbo-access-art{border-radius:11px}
+#inicio .rumbo-access-grid>button>.rumbo-section-chip{background:color-mix(in srgb,var(--tile) 19%,var(--white));color:var(--ink)}
+#novedades #cp31-news .panel{border-radius:18px;box-shadow:var(--ip-surface-shadow);background:var(--white)}
+#novedades #cp31-news .ip-news-glyph{height:60px;border-radius:12px;padding-inline:12px;background:linear-gradient(106deg,color-mix(in srgb,var(--r-tile,var(--accent)) 21%,var(--white)),color-mix(in srgb,var(--r-tile,var(--accent)) 10%,var(--white)))}
+#novedades #cp31-news .ip-news-glyph svg:first-child{width:25px;height:25px}
+#novedades #cp31-news .ip-news-glyph svg+svg{width:108px;height:58px;opacity:.32}
+#ip-mobile-sheet{border-radius:23px;padding:13px;background:var(--white);box-shadow:var(--ip-dock-shadow);overscroll-behavior:contain}
+#ip-mobile-sheet .ip-sheet-head{margin-bottom:10px}
+#ip-mobile-sheet .ip-sheet-head>h2{font-size:1.13rem;letter-spacing:-.025em}
+#ip-mobile-sheet .ip-sheet-close{background:var(--field);color:var(--ink)}
+#ip-mobile-sheet .ip-sheet-profile .ip-profile-link{border-radius:16px;min-height:60px;background:var(--pale)}
+#ip-mobile-sheet .ip-sheet-grid section h3{margin:2px 2px 6px;font-weight:650}
+#ip-mobile-sheet .ip-sheet-tiles{gap:6px}
+#ip-mobile-sheet .ip-sheet-tiles button{
+ min-height:51px;border-radius:13px;padding:5px 7px;gap:7px;font-weight:550;background:var(--field);
+}
+#ip-mobile-sheet .ip-sheet-tiles button .ico{
+ width:30px;height:30px;padding:6px;box-sizing:border-box;border-radius:9px;
+ background:color-mix(in srgb,var(--ip-nav-color,var(--accent)) 14%,var(--white));
+ color:color-mix(in srgb,var(--ip-nav-color,var(--accent)) 68%,var(--ink));
+}
+#ip-mobile-sheet button[aria-current=page]{background:var(--pale);border-color:var(--accent)}
+#ip-mobile-sheet :is([data-dest=reglamentos],[data-dest=procesal]){--ip-nav-color:#7951c2}
+#ip-mobile-sheet :is([data-dest=transito],[data-dest=herramientas]){--ip-nav-color:#a65b0a}
+#ip-mobile-sheet :is([data-dest=drogas],[data-dest=novedades]){--ip-nav-color:#a43270}
+#ip-mobile-sheet :is([data-dest=tips],[data-dest=fuentes]){--ip-nav-color:#14766d}
+#ip-mobile-sheet :is(button,[data-dest]):focus-visible,body>nav.ip-social-bottom button:focus-visible{
+ outline:2px solid var(--accent);outline-offset:-2px
+}
+@media(max-width:1180px),(max-width:1366px) and (pointer:coarse){
+ body>nav.ip-social-bottom{background:var(--white);border:1px solid var(--line);box-shadow:var(--ip-dock-shadow)}
+ body>nav.ip-social-bottom>button{min-height:47px;z-index:1;position:relative;line-height:1.15}
+ body>nav.ip-social-bottom>button .ico{width:22px;height:22px}
+ body>nav.ip-social-bottom>button[data-page=actas]:not(.active){--ip-dock-ink:#147266}
+ body>nav.ip-social-bottom>button[data-page=beneficios]:not(.active){--ip-dock-ink:#94335e}
+ body>nav.ip-social-bottom>button .ico{color:var(--ip-dock-ink,currentColor)}
+ :root[data-theme=dark] body>nav.ip-social-bottom>button[data-page=actas]:not(.active){--ip-dock-ink:#8ad8c9}
+ :root[data-theme=dark] body>nav.ip-social-bottom>button[data-page=beneficios]:not(.active){--ip-dock-ink:#f0afd0}
+ body>nav.ip-social-bottom[data-glider=ready]>button:is(.active,[aria-expanded=true],.ip-dock-subactive){background:transparent;color:var(--green)}
+ body>nav.ip-social-bottom[data-glider=ready]>button:is(.active,[aria-expanded=true])::before{content:none}
+ body>nav.ip-social-bottom>.ip-dock-glider{
+  position:absolute;top:3px;bottom:3px;left:0;z-index:0;pointer-events:none;border-radius:14px;
+  width:var(--ip-glider-w,0px);transform:translateX(var(--ip-glider-x,0px));background:var(--pale);
+ }
+ #ip-mobile-sheet{bottom:calc(max(10px,env(safe-area-inset-bottom)) + 67px)}
+}
+@media(min-width:761px) and (max-width:1180px),(min-width:761px) and (max-width:1366px) and (pointer:coarse){
+ .topbar .topinner{grid-template-columns:auto minmax(0,1fr)!important;gap:12px}
+ .topbar .brand .brand-wordmark{display:inline-block;color:var(--green)}
+}
+@media(max-width:760px){
+ #contenido>.page>.module-head,#contenido>#inicio>.rumbo-hero{border-radius:19px}
+ #inicio .rumbo-access-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ #inicio .rumbo-access-grid>button>.rumbo-access-art>.ip-hires-scene{aspect-ratio:2.05}
+}
+@media(prefers-reduced-motion:no-preference){
+ body>nav.ip-social-bottom[data-glider=ready]>.ip-dock-glider{transition:transform 285ms var(--ip-ease),width 285ms var(--ip-ease)}
+ body>nav.ip-social-bottom>button,#ip-mobile-sheet .ip-sheet-tiles button{transition:scale 145ms ease,background-color 175ms ease,color 175ms ease}
+ body>nav.ip-social-bottom>button:active,#ip-mobile-sheet .ip-sheet-tiles button:active{scale:.95}
+ #ip-mobile-sheet:popover-open{animation:ip-dock-menu-in 265ms var(--ip-ease) both}
+ @keyframes ip-dock-menu-in{from{opacity:.65;translate:0 5px}to{opacity:1;translate:0 0}}
+}
+.topbar .ip-head-search input{background:var(--field)}
+#ip-mobile-sheet .ip-sheet-tiles button[data-dest=novedades]{grid-column:1/-1}
+@media(min-width:365px) and (max-width:760px){
+ .topbar .brand .brand-wordmark{display:inline-block;color:var(--green);font-size:1.12rem}
+ #inicio .rumbo-access-grid>button:first-child{grid-column:1/-1;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);column-gap:8px;align-content:center;padding:7px}
+ #inicio .rumbo-access-grid>button:first-child>.rumbo-access-art{grid-area:1/2/4/3}
+ #inicio .rumbo-access-grid>button:first-child>.rumbo-access-art>.ip-hires-scene{aspect-ratio:2.45}
+ #inicio .rumbo-access-grid>button:first-child>:not(.rumbo-access-art){grid-column:1}
+}
+
+#ip-global-tabs{position:relative;align-items:center}
+#ip-global-tabs button{border-radius:13px;z-index:1;height:46px}
+#ip-global-tabs[data-glider=ready] button.active{background:transparent}
+#ip-global-tabs[data-glider=ready] button.active:after{content:none}
+#ip-global-tabs>.ip-dock-glider{
+ position:absolute;z-index:0;pointer-events:none;left:0;top:50%;height:46px;border-radius:13px;
+ width:var(--ip-glider-w,0px);translate:var(--ip-glider-x,0px) -50%;background:var(--pale);
+}
+@media(prefers-reduced-motion:no-preference){
+ #ip-global-tabs[data-glider=ready]>.ip-dock-glider{transition:translate 260ms var(--ip-ease),width 260ms var(--ip-ease)}
+}
+</style>
+</head><body><div id="ip-boot-indicator" aria-hidden="true"><span class="ip-boot-track"></span><span>Cargando InfoPol…</span></div><noscript><p style="padding:1rem;background:#fff4d5;color:#222">Activa JavaScript en Chrome, Edge o Firefox para utilizar el buscador y descargar las actas.</p></noscript>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header class="topbar"><div class="topinner"><div class="ip-top-start"><button class="brand" data-page="inicio" aria-label="Inicio de InfoPol"><svg class="ip-initial-mark" width="38" height="38" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
  <rect width="64" height="64" rx="16" fill="var(--ip-mark-bg)"/>
@@ -4943,6 +5041,13 @@ cpSyn.push(['ruf','uso fuerza','ley 21849','ley 21 849'],['televigilancia','regi
  .benef-shell .hero .rumbo-benef-header{width:89%;height:100%;opacity:.59;aspect-ratio:auto}
 }
 
+
+.benef-shell .hero,.benef-shell .ip-benef-searchbox{border-radius:20px}
+.benef-shell .card{border-radius:17px}
+@media(prefers-reduced-motion:no-preference){
+ .benef-shell .ip37-categories button{transition:background-color .18s,color .18s,scale .15s}
+ .benef-shell .ip37-categories button:active{scale:.97}
+}
 </style><div class="benef-shell"><div class="wrap">
 <section class="hero" aria-labelledby="heading">
 <span class="rumbo-benef-header" aria-hidden="true"><svg viewBox="0 0 610 230" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
@@ -5529,26 +5634,64 @@ render();
  }
 })();
 </script><script id="ip-motion-script">(() => {
- const reduce=matchMedia('(prefers-reduced-motion: reduce)');
- const root=document.documentElement;
- function enter(id){
-  if(reduce.matches)return;
-  const section=document.getElementById(id);
-  if(!section?.classList.contains('page'))return;
-  section.classList.remove('ip-view-enter');
-  requestAnimationFrame(()=>{if(!section.classList.contains('hidden')&&!reduce.matches)section.classList.add('ip-view-enter')});
+ const root=document.documentElement, dock=document.querySelector('body>nav.ip-social-bottom');
+ const more=document.getElementById('ip-more-mobile'), sheet=document.getElementById('ip-mobile-sheet');
+ const feedback=sheet.querySelector('button[data-dest=sugerencias]');
+ if(feedback){
+  const icon=feedback.querySelector('svg');
+  feedback.replaceChildren(...(icon?[icon]:[]),document.createTextNode('Sugerencias y errores'));
  }
- document.addEventListener('page-change',e=>enter(e.detail));
- document.addEventListener('animationend',e=>{
-  if(e.animationName==='ip-view-in'&&e.target.classList.contains('page'))e.target.classList.remove('ip-view-enter');
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ const desktop=document.getElementById('ip-global-tabs');
+ for(const bar of [dock,desktop]){
+  const glider=document.createElement('span');
+  glider.className='ip-dock-glider';glider.setAttribute('aria-hidden','true');bar.prepend(glider);
+ }
+ const tabs=[...desktop.querySelectorAll('button[data-page]')];
+ const routes=[...dock.querySelectorAll('button[data-page]')];
+ let route=document.querySelector('#contenido>.page:not(.hidden)')?.id||'inicio', animation;
+ let initialized=false;
+ const frames=new WeakMap();
+ function position(bar,target){
+  const width=target?.offsetWidth||0;
+  if(!width){delete bar.dataset.glider;bar.style.setProperty('--ip-glider-w','0px');return}
+  bar.style.setProperty('--ip-glider-x',target.offsetLeft+'px');
+  bar.style.setProperty('--ip-glider-w',width+'px');
+  if(bar.dataset.glider!=='ready'){
+   cancelAnimationFrame(frames.get(bar));
+   frames.set(bar,requestAnimationFrame(()=>{if(target.offsetWidth)bar.dataset.glider='ready'}));
+  }
+ }
+ function updateDock(){
+  const active=routes.find(b=>b.dataset.page===route);
+  more.classList.toggle('ip-dock-subactive',!active);
+  position(dock,more.getAttribute('aria-expanded')==='true'?more:(active||more));
+  position(desktop,tabs.find(b=>b.dataset.page===route));
+ }
+ function enter(id,previous){
+  if(animation)animation.cancel();
+  if(reduced.matches||typeof Element.prototype.animate!=='function')return;
+  const page=document.getElementById(id);
+  if(!page?.matches('#contenido>.page:not(.hidden)'))return;
+  const a=routes.findIndex(b=>b.dataset.page===previous), b=routes.findIndex(t=>t.dataset.page===id);
+  const horizontal=a>=0&&b>=0&&a!==b&&dock.offsetWidth>0;
+  const offset=horizontal?((b>a?1:-1)*14)+'px 0':'0 7px';
+  animation=page.animate([{opacity:.76,translate:offset},{opacity:1,translate:'0 0'}],{
+   duration:horizontal?280:220,easing:'cubic-bezier(.22,.75,.25,1)'
+  });
+ }
+ document.addEventListener('page-change',e=>{
+  const previous=route;route=e.detail;updateDock();
+  if(initialized&&route!==previous)enter(route,previous);
  });
+ sheet.addEventListener('toggle',updateDock);
+ if(typeof ResizeObserver==='function'){const measure=new ResizeObserver(updateDock);measure.observe(dock);measure.observe(desktop)}
+ window.addEventListener('resize',updateDock,{passive:true});
+ reduced.addEventListener('change',()=>{if(reduced.matches)animation?.cancel()});
+ updateDock();
  const finished=()=>{
   document.dispatchEvent(new Event('ip:portal-ready'));
-  if(!root.dataset.ipRevealed){
-   root.dataset.ipRevealed='true';
-   const page=document.querySelector('#contenido>.page:not(.hidden)');
-   if(page)enter(page.id);
-  }
+  root.dataset.ipRevealed='true';initialized=true;updateDock();
  };
  if(typeof ready==='undefined')finished();else Promise.resolve(ready).then(finished,finished);
 })();
