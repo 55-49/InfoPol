@@ -2160,8 +2160,14 @@ html[data-theme=dark] #consulta .ip-find-group[data-search-kind=benefit]{--tint:
 @media (min-height:850px) and (min-width:1181px) and (pointer:fine),(min-height:850px) and (min-width:1367px){
  :root:not([data-ip-font=large]) .ip-social-shell.shell .ip-rail.ip-left{position:sticky;top:calc(var(--ip-top) + 12px)}
 }
+/* Give every icon the same physical center, regardless of older tablet rules. */
+body>nav#ip-dock>button{
+ display:flex;flex-direction:column;align-items:center;justify-content:center;
+ justify-self:stretch;width:100%;margin:0;padding:0;text-align:center;
+}
+body>nav#ip-dock>button>.ico{flex:none;margin:0;align-self:center}
 body>nav#ip-dock>button>.ip-dock-label{display:none!important}
-@media (min-width:900px) and (pointer:fine),(min-width:1367px){
+@media (min-width:740px){
  body>nav#ip-dock{width:min(470px,calc(100% - 24px))!important}
  body>nav#ip-dock>button{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;min-height:55px;height:55px}
  body>nav#ip-dock>button>.ico{width:21px;height:21px;flex:none}
