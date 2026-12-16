@@ -2320,6 +2320,7 @@ body>nav#ip-dock>button>.ip-dock-label{display:none!important}
 }
 :root body{font-family:var(--ui-font);background-color:var(--ui-bg);color:var(--ui-ink)}
 :is(button,input,select,textarea){font-family:inherit}
+:root :is(.topbar,.top) input::placeholder{color:var(--ui-muted);opacity:1}
 :root :is(.topbar,.top){background:var(--ui-surface);border-bottom-color:var(--ui-line)}
 :root :is(.topbar,.top) :is(.ip-head-search input,.search){background-color:var(--ui-field);border-radius:24px}
 :root :is(.topbar,.top) :is(.ip-header-icon,.header-menu,.header-action,#ip-calendar-button){
@@ -2350,6 +2351,18 @@ body>nav#ip-dock>button>.ip-dock-label{display:none!important}
 :root,:root[data-ip-theme=blue]{--accent:var(--ui-action);--green:var(--ui-link)}
 :root[data-theme=dark][data-theme=dark]{--accent:#2a60b6;--green:var(--ui-link)}
 #contenido :is(.module-head .pagetitle,.home-section-title){letter-spacing:-.024em}
+:root[data-theme=dark] #contenido>.page>.module-head,
+:root[data-theme=dark] #contenido #inicio>.rumbo-hero{
+ background:linear-gradient(105deg,var(--ui-surface) 38%,var(--ui-selected))!important;
+}
+:root[data-theme=dark] #contenido>.page>.module-head::after,
+:root[data-theme=dark] #contenido #inicio>.rumbo-hero::after{
+ background:linear-gradient(92deg,var(--ui-surface) 20%,transparent 83%)!important;
+}
+:root[data-theme=dark] #contenido>.page :is(.module-head,.rumbo-hero) .rumbo-header-art{opacity:.24!important}
+:root[data-theme=dark] #contenido>.page :is(.module-head,.rumbo-hero) :is(.lead,.rumbo-hero-copy p:not(.eyebrow)){color:var(--ui-muted)}
+:root[data-theme=dark] #contenido>.page :is(.module-head,.rumbo-hero) .eyebrow{color:var(--ui-link)}
+:root[data-theme=dark] #contenido #favoritos .ms-privacy{color:var(--ui-muted)}
 </style>
 </head><body><div id="ip-boot-indicator" aria-hidden="true"><span class="ip-boot-track"></span><span>Cargando InfoPol…</span></div><noscript><p style="padding:1rem;background:#fff4d5;color:#222">Activa JavaScript en Chrome, Edge o Firefox para utilizar el buscador y descargar las actas.</p></noscript>
 <a class="skip" href="#contenido">Saltar al contenido</a>
