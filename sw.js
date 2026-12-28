@@ -1,7 +1,7 @@
-/* Solo recursos públicos del propio sitio; no almacena respuestas de servicios externos. */
+/* 28/12/2026: actualiza el núcleo sin borrar los documentos offline del usuario. Solo recursos públicos locales. */
 'use strict';
 const CACHE='infopol-offline-20261227-v1',SCOPE=self.registration.scope;
-const core=['./','index.html','assets/infopol-ui-20261227.css','assets/infopol-ui-20261227.js'];
+const core=['./','index.html','assets/infopol-ui-20261227.css','assets/infopol-responsive-20261228.css','assets/infopol-ui-20261227.js'];
 const local=u=>u.origin===self.location.origin&&u.href.startsWith(SCOPE);
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(core.map(p=>new Request(new URL(p,SCOPE),{cache:'reload'})));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('infopol-offline-')&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));

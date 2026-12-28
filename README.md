@@ -21,6 +21,13 @@ Inicio más compacto, accesos personalizables, mejoras de accesibilidad visual y
 
 La revisión documental de base corresponde al **22/12/2026**. Esta actualización de interfaz no constituye una revisión jurídica nueva. Las novedades se generan desde el catálogo local, no desde una consulta legislativa en tiempo real.
 
+## Actualización del 28/12/2026
+
+- Etiquetas de navegación visibles en teléfonos y tablets; ilustración de Inicio integrada al fondo completo.
+- Botones de guardar y vista previa de actas de 44 × 44 px en lista y cuadrícula; descarga alineada.
+- Revisión selectiva: Ley 21.866 publicada el 24/12/2026 (CVE 2924757), actualizada en Novedades y Remuneraciones. [Fuente oficial](https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf).
+- Pruebas de regresión para anchos de 360, 390, 768 y 1024 px y preservación de recursos offline.
+
 ## Consulta sin conexión
 
 En **Mi espacio → Preparar biblioteca sin conexión**, guarda los recursos públicos del portal antes de desconectarte. Requiere una primera visita por HTTPS y un navegador compatible. Los datos externos, como meteorología y beneficios en línea, no se actualizan sin Internet. El navegador puede eliminar la caché para liberar espacio.
